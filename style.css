@@ -1,10 +1,10 @@
 @font-face {
   font-family: 'icomoon';
-  src:  url('fonts/icomoon.eot?jygf58');
-  src:  url('fonts/icomoon.eot?jygf58#iefix') format('embedded-opentype'),
-    url('fonts/icomoon.ttf?jygf58') format('truetype'),
-    url('fonts/icomoon.woff?jygf58') format('woff'),
-    url('fonts/icomoon.svg?jygf58#icomoon') format('svg');
+  src:  url('fonts/icomoon.eot?3nkos1');
+  src:  url('fonts/icomoon.eot?3nkos1#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?3nkos1') format('truetype'),
+    url('fonts/icomoon.woff?3nkos1') format('woff'),
+    url('fonts/icomoon.svg?3nkos1#icomoon') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
@@ -25,173 +25,11 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
-.icon-messages:before {
-  content: "\e907";
+.icon-ping:before {
+  content: "\eb26";
 }
-.icon-message-typing:before {
-  content: "\e908";
-}
-.icon-message:before {
-  content: "\e909";
-}
-.icon-local_restaurant:before {
-  content: "\e90a";
-}
-.icon-restaurant_menu:before {
-  content: "\e90a";
-}
-.icon-menu:before {
-  content: "\e90c";
-}
-.icon-home:before {
-  content: "\e91c";
-}
-.icon-mail_outline:before {
-  content: "\e91d";
-}
-.icon-email:before {
-  content: "\e921";
-}
-.icon-mail:before {
-  content: "\e921";
-}
-.icon-markunread:before {
-  content: "\e921";
-}
-.icon-local_post_office:before {
-  content: "\e921";
-}
-.icon-message-square:before {
-  content: "\e923";
-}
-.icon-message-circle:before {
-  content: "\e931";
-}
-.icon-menu1:before {
-  content: "\e932";
-}
-.icon-home1:before {
-  content: "\e933";
-}
-.icon-github:before {
-  content: "\e934";
-}
-.icon-mail1:before {
-  content: "\e939";
-}
-.icon-chat:before {
-  content: "\e940";
-}
-.icon-bubbles:before {
-  content: "\e940";
-}
-.icon-talk:before {
-  content: "\e940";
-}
-.icon-message1:before {
-  content: "\e940";
-}
-.icon-conversation:before {
-  content: "\e940";
-}
-.icon-adjustments:before {
-  content: "\e941";
-}
-.icon-settings:before {
-  content: "\e941";
-}
-.icon-options:before {
-  content: "\e941";
-}
-.icon-equalizer:before {
-  content: "\e941";
-}
-.icon-preferences:before {
-  content: "\e941";
-}
-.icon-envelope:before {
-  content: "\e946";
-}
-.icon-email1:before {
-  content: "\e946";
-}
-.icon-mail2:before {
-  content: "\e946";
-}
-.icon-letter:before {
-  content: "\e946";
-}
-.icon-contact:before {
-  content: "\e946";
-}
-.icon-envelope1:before {
-  content: "\e953";
-}
-.icon-email2:before {
-  content: "\e953";
-}
-.icon-mail3:before {
-  content: "\e953";
-}
-.icon-letter1:before {
-  content: "\e953";
-}
-.icon-contact1:before {
-  content: "\e953";
-}
-.icon-params:before {
-  content: "\e957";
-}
-.icon-equalizer1:before {
-  content: "\e957";
-}
-.icon-preferences1:before {
-  content: "\e957";
-}
-.icon-settings1:before {
-  content: "\e957";
-}
-.icon-options1:before {
-  content: "\e957";
-}
-.icon-paperplane:before {
-  content: "\e959";
-}
-.icon-send:before {
-  content: "\e959";
-}
-.icon-flight:before {
-  content: "\e959";
-}
-.icon-email3:before {
-  content: "\e959";
-}
-.icon-mail4:before {
-  content: "\e95a";
-}
-.icon-email4:before {
-  content: "\e95a";
-}
-.icon-letter2:before {
-  content: "\e95a";
-}
-.icon-envelope2:before {
-  content: "\e95a";
-}
-.icon-contact2:before {
-  content: "\e95a";
-}
-.icon-mail-envelope-closed:before {
-  content: "\e95e";
-}
-.icon-mail-envelope-closed1:before {
-  content: "\e95f";
-}
-.icon-mail-envelope-closed2:before {
-  content: "\e960";
-}
-.icon-mail-envelope-closed3:before {
-  content: "\e961";
+.icon-game:before {
+  content: "\eb27";
 }
 .icon-equalizer2:before {
   content: "\e962";
@@ -1738,6 +1576,195 @@
 .icon-IcoMoon:before {
   content: "\eb1d";
 }
+.icon-messages:before {
+  content: "\e907";
+}
+.icon-message-typing:before {
+  content: "\e908";
+}
+.icon-message:before {
+  content: "\e909";
+}
+.icon-videogame_asset:before {
+  content: "\eb21";
+}
+.icon-games:before {
+  content: "\eb22";
+}
+.icon-local_restaurant:before {
+  content: "\e90a";
+}
+.icon-restaurant_menu:before {
+  content: "\e90a";
+}
+.icon-menu:before {
+  content: "\e90c";
+}
+.icon-home:before {
+  content: "\e91c";
+}
+.icon-mail_outline:before {
+  content: "\e91d";
+}
+.icon-email:before {
+  content: "\e921";
+}
+.icon-mail:before {
+  content: "\e921";
+}
+.icon-markunread:before {
+  content: "\e921";
+}
+.icon-local_post_office:before {
+  content: "\e921";
+}
+.icon-message-square:before {
+  content: "\e923";
+}
+.icon-message-circle:before {
+  content: "\e931";
+}
+.icon-menu1:before {
+  content: "\e932";
+}
+.icon-home1:before {
+  content: "\e933";
+}
+.icon-github:before {
+  content: "\e934";
+}
+.icon-mail1:before {
+  content: "\e939";
+}
+.icon-puzzle:before {
+  content: "\eb25";
+}
+.icon-chat:before {
+  content: "\e940";
+}
+.icon-bubbles:before {
+  content: "\e940";
+}
+.icon-talk:before {
+  content: "\e940";
+}
+.icon-message1:before {
+  content: "\e940";
+}
+.icon-conversation:before {
+  content: "\e940";
+}
+.icon-adjustments:before {
+  content: "\e941";
+}
+.icon-settings:before {
+  content: "\e941";
+}
+.icon-options:before {
+  content: "\e941";
+}
+.icon-equalizer:before {
+  content: "\e941";
+}
+.icon-preferences:before {
+  content: "\e941";
+}
+.icon-gamepad1:before {
+  content: "\eb23";
+}
+.icon-pacman1:before {
+  content: "\eb24";
+}
+.icon-envelope:before {
+  content: "\e946";
+}
+.icon-email1:before {
+  content: "\e946";
+}
+.icon-mail2:before {
+  content: "\e946";
+}
+.icon-letter:before {
+  content: "\e946";
+}
+.icon-contact:before {
+  content: "\e946";
+}
+.icon-envelope1:before {
+  content: "\e953";
+}
+.icon-email2:before {
+  content: "\e953";
+}
+.icon-mail3:before {
+  content: "\e953";
+}
+.icon-letter1:before {
+  content: "\e953";
+}
+.icon-contact1:before {
+  content: "\e953";
+}
+.icon-params:before {
+  content: "\e957";
+}
+.icon-equalizer1:before {
+  content: "\e957";
+}
+.icon-preferences1:before {
+  content: "\e957";
+}
+.icon-settings1:before {
+  content: "\e957";
+}
+.icon-options1:before {
+  content: "\e957";
+}
+.icon-paperplane:before {
+  content: "\e959";
+}
+.icon-send:before {
+  content: "\e959";
+}
+.icon-flight:before {
+  content: "\e959";
+}
+.icon-email3:before {
+  content: "\e959";
+}
+.icon-mail4:before {
+  content: "\e95a";
+}
+.icon-email4:before {
+  content: "\e95a";
+}
+.icon-letter2:before {
+  content: "\e95a";
+}
+.icon-envelope2:before {
+  content: "\e95a";
+}
+.icon-contact2:before {
+  content: "\e95a";
+}
+.icon-mail-envelope-closed:before {
+  content: "\e95e";
+}
+.icon-mail-envelope-closed1:before {
+  content: "\e95f";
+}
+.icon-mail-envelope-closed2:before {
+  content: "\e960";
+}
+.icon-mail-envelope-closed3:before {
+  content: "\e961";
+}
+.icon-pen:before {
+  content: "\e99e";
+}
+.icon-blog:before {
+  content: "\e9a2";
+}
 .icon-envelope4:before {
   content: "\e97e";
 }
@@ -1762,6 +1789,9 @@
 .icon-mail8:before {
   content: "\e97f";
 }
+.icon-game-controller:before {
+  content: "\eb1f";
+}
 .icon-message2:before {
   content: "\e980";
 }
@@ -1779,6 +1809,9 @@
 }
 .icon-envelope6:before {
   content: "\e985";
+}
+.icon-gamepad:before {
+  content: "\eb20";
 }
 .icon-tencent-weibo:before {
   content: "\e987";
